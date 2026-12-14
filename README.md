@@ -1,6 +1,7 @@
 [![Lean 4](https://img.shields.io/github/actions/workflow/status/catskillsresearch/lrsodincic/build.yml?label=Lean%204)](https://github.com/catskillsresearch/lrsodincic/actions/workflows/build.yml)
+[![HAL.science hal-05776307v1](https://img.shields.io/badge/HAL.science-hal--05776307v1-0f766e.svg)](https://hal.science/hal-05776307) 
 
-# LRSODInCIC
+# D∞ in the Calculus of Inductive Constructions
 
 L/R/S/O/D axiom layers embedded in Lean 4's CIC — no Mathlib.
 
